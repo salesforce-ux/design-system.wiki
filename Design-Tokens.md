@@ -27,46 +27,45 @@ naming schema.
 
 Token naming chains in this order:
 
-1. **Token Category Prefix**
-   Indicates the type of token and how it's used
-   _Example_: <code><strong>colorBackground</strong></code>
-2. **Object**
+1. **Object**
    The object the token is used for. This can be multiple words (camelCased).
-   _Example_: <code>colorBackground<strong>Button</strong></code>
+   _Example_: <code><strong>button</strong></code>
+2. **Token Property**
+   Indicates the type of token and how it's used
+   _Example_: <code>button<strong>ColorBackground</strong></code>
 3. **Object Alternate**
    An alternate on the object
-   _Example_: <code>colorBackgroundButton<strong>Secondary</strong></code>
+   _Example_: <code>buttonColorBackground<strong>Secondary</strong></code>
 4. **States**
    Stateful or Pseudo Class
-   _Example_: <code>colorBackgroundButtonSecondary<strong>Hover</strong></code>
+   _Example_: <code>buttonColorBackgroundSecondary<strong>Hover</strong></code>
 5. **Variations** Modfier for when the object falls on a different background
-   _Example_: <code>colorBackgroundButtonSecondaryHover<strong>Inverse</strong></code>
+   _Example_: <code>buttonColorBackgroundSecondaryHover<strong>Inverse</strong></code>
 
 **NOTE: **We are showing a worse-case-scenario here. Most tokens do not 
 require all these modfiers. But in case it's needed, this is the order it 
 should be in.
 
-## Token Category Prefixes
+## Token Property Prefixes
 
-Tokens are prefixed with a namespace that help indicate how the tokens are 
-used.
+Tokens are namespaced to indicate how the tokens are used.
 
 ### Typography
 
-| TOKEN PREFIX  | CSS PROPERTY  | DESCRIPTION |
-|---------------|---------------|-------------|
-| `fontWeight`… | `font-weight` | Font Weight |
-| `fontSize`…   | `font-size`   | Type Scale  |
-| `lineHeight`… | `line-height` | Leading     |
-| `fontFamily`… | `font-family` | Font Family |
+| TOKEN PREFIX   | CSS PROPERTY  | DESCRIPTION |
+|----------------|---------------|-------------|
+| `…FontWeight`… | `font-weight` | Font Weight |
+| `…FontSize`…   | `font-size`   | Type Scale  |
+| `…LineHeight`… | `line-height` | Leading     |
+| `…FontFamily`… | `font-family` | Font Family |
 
 ### Colors
 
-| TOKEN PREFIX       | CSS PROPERTY       | DESCRIPTION |
-|--------------------|--------------------|-------------|
-| `colorBackground`… | `background-color` | Background  |
-| `colorBorder`…     | `border-color`     | Border      |
-| `colorText`…       | `color`            | Foreground  |
+| TOKEN PREFIX        | CSS PROPERTY       | DESCRIPTION |
+|---------------------|--------------------|-------------|
+| `…colorBackground`… | `background-color` | Background  |
+| `…colorBorder`…     | `border-color`     | Border      |
+| `…colorText`…       | `color`            | Foreground  |
 
 ### Style
 
@@ -77,24 +76,24 @@ used.
 
 ### Layout Metrics
 
-| TOKEN PREFIX   | CSS PROPERTY          | DESCRIPTION                |
-|----------------|-----------------------|----------------------------|
-| `width`…       | `width`               | Hard widths                |
-| `minWidth`…    | `min-width`           | Minimum widths             |
-| `maxWidth`…    | `max-width`           | Maximum widths             |
-| `height`…      | `height`              | Hard heights               |
-| `minHeight`…   | `min-height`          | Minimum heights            |
-| `maxHeight`…   | `max-height`          | Maximum heights            |
-| `square`…      | `width` & `height`    | Width & Height is the same |
-| `borderWidth`… | `border-width`        | Border size                |
-| `flex`…        | `flex`                | Flex ratio size            |
-| `spacing`…     | `margin` or `padding` | Gutters & spacing          |
+| TOKEN PREFIX    | CSS PROPERTY          | DESCRIPTION                |
+|-----------------|-----------------------|----------------------------|
+| `…width`…       | `width`               | Hard widths                |
+| `…minWidth`…    | `min-width`           | Minimum widths             |
+| `…maxWidth`…    | `max-width`           | Maximum widths             |
+| `…height`…      | `height`              | Hard heights               |
+| `…minHeight`…   | `min-height`          | Minimum heights            |
+| `…maxHeight`…   | `max-height`          | Maximum heights            |
+| `…square`…      | `width` & `height`    | Width & Height is the same |
+| `…borderWidth`… | `border-width`        | Border size                |
+| `…flex`…        | `flex`                | Flex ratio size            |
+| `…spacing`…     | `margin` or `padding` | Gutters & spacing          |
 
 ### Motion
 
 | TOKEN PREFIX | CSS PROPERTY | DESCRIPTION                   |
 |--------------|--------------|-------------------------------|
-| `duration`…  | `duration`   | Transition time               |
+| `…duration`…  | `duration`   | Transition time               |
 
 ## Suffixes
 
